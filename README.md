@@ -1,18 +1,27 @@
-# GitHub Repository Bootstrap
+# FMCGInsightMesh
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+FMCG customer and channel intelligence analyzing retailer purchases, discounts, payments, visits, and distribution patterns to help commercial teams understand account performance and surface retention, growth, and other commercial opportunities.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+FMCG businesses work across retailers, distributors, territories, and channels. Relevant evidence may be spread across purchase patterns, discount activity, payment behavior, field visits, and distribution coverage. FMCGInsightMesh is intended to help teams interpret these signals together and understand where an account or channel may need attention.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+The product concept focuses on:
+- Account and retailer performance context across purchases, discounts, payments, visits, and distribution.
+- Trends and changes in customer and channel behavior.
+- Potential retention, growth, and commercial opportunities supported by visible evidence.
+- Reviewable insights for account, sales, and trade-marketing teams.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+These are product capability areas to validate, not claims of measured retention uplift, sales growth, predictive accuracy, or customer adoption. Whether the product is a CRM replacement or an intelligence layer remains an open product question.
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+## Product documentation
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+- [Product overview](docs/product/overview.md)
+- [Product scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Product discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+
+> **Repository engineering baseline:** The sections below retain the inherited repository governance, contribution, adoption, and agent guidance. They describe how this repository is maintained; they are not FMCGInsightMesh product capabilities.
 
 ## Why this exists
 
